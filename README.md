@@ -1,4 +1,13 @@
-# mcp-joplin: Joplin MCP server for LLM integration
+# mcp-joplin: Joplin MCP server for LLM integration (archived)
+
+> **Archived in December 2026 and no longer maintained.** Joplin now has its own
+> [built-in MCP server](https://joplinapp.org/help/apps/ai_mcp); use that instead.
+>
+> It is not a like-for-like replacement: its documentation doesn't list attachments, change
+> notifications or notebook deletion, it listens on `127.0.0.1` only, and stdio clients need a
+> bridge. If you keep running this server, read the
+> [known issues](https://github.com/Darkflib/mcp-joplin/issues/24) first: one affects delete
+> confirmations. Setting `MCP_READ_ONLY=true` removes the delete tools.
 
 This project provides a Streamable HTTP MCP server over the Joplin Data API (Web Clipper).
 It enables MCP clients (including coding agents/LLMs) to read and manage notes, folders,
